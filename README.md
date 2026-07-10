@@ -36,24 +36,6 @@ An AI-powered web application for **Diabetic Foot Ulcer (DFU) detection and seve
 
 ---
 
-## Project Structure
-
-```text
-DFU_Project/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-├── dfu_model.tflite
-├── clinical_model.tflite
-├── scaler.json
-├── assets/
-├── utils/
-└── sample_images/
-```
-
----
-
 ## Machine Learning Models
 
 ### Image Model
